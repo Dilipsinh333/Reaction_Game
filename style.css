@@ -1,0 +1,33 @@
+body {
+    text-align: center;
+    margin: 0px;
+    padding: 0px;
+}
+
+.topBar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin: 30px auto;
+}
+
+.mainBox {
+    position: relative;
+    border: 2px solid black;
+    width: 600px;
+    height: 400px;
+    margin: 0px auto;
+}
+
+#redBox {
+    position: absolute;
+    display: none;
+    background: red;
+    width: 40px;
+    height: 40px;
+}
+
+table {
+    column-width: 15px;
+}
